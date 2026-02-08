@@ -1,0 +1,33 @@
+# MATLAB Generated Files
+*.asv
+*.autosave
+*.lck
+generated/
+slprj/
+sfprj/
+.matlab/
+*.mex*
+*.slxc
+
+# Simulink
+slprj/
+*_acc.c
+*_acc.h
+*_acc.lib
+*_acc.obj
+
+# Octave
+*.oct
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# MacOS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.log
